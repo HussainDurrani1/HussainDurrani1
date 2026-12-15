@@ -1,141 +1,120 @@
-<!-- Style 01: Hybrid Bento + Dark Modern (Recommended) -->
+<!-- Style 02: Terminal / Neofetch CLI Developer -->
 <!-- Requires: .github/workflows/snake.yml (included in Downloads/workflows/) -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Hussain%20Durrani&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Gen%20AI%20Builder%20%E2%80%A2%20CS%20Student&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Hussain Durrani Header" />
-</p>
+```text
+ _   _ _   _ ____ ____    _    ___ _   _   ____  _   _ ____  ____      _    _   _ ___
+| | | | | | / ___/ ___|  / \  |_ _| \ | | |  _ \| | | |  _ \|  _ \    / \  | \ | |_ _|
+| |_| | | | \___ \___ \ / _ \  | ||  \| | | | | | | | | |_) | |_) |  / _ \ |  \| || |
+|  _  | |_| |___) |__) / ___ \ | || |\  | | |_| | |_| |  _ <|  _ <  / ___ \| |\  || |
+|_| |_|\___/|____/____/_/   \_\___|_| \_| |____/ \___/|_| \_\_| \_\/_/   \_\_| \_|___|
+```
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+scalable+backends+%26+REST+APIs;Engineering+Gen+AI+agents+with+LangChain;Solving+DSA+in+C%2B%2B+%7C+Open+to+Collaborate" alt="Typing SVG" />
-  </a>
-</p>
+```bash
+hussain@dev:~$ neofetch --profile
+```
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hussain-durrani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/Hu55a1nDurran1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:hussaindurrani85@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.instagram.com/hussain__durrani/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <img src="https://komarev.com/ghpvc/?username=HussainDurrani1&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-</p>
-
----
-
-<!-- Bento Row 1: About Me + Current Snapshot -->
-<table align="center" width="100%">
-  <tr>
-    <td width="58%" valign="top">
-      <h3>🧬 About Me</h3>
-      <ul>
-        <li>🎓 <strong>CS Undergraduate</strong> focused on Backend Systems &amp; Applied Gen AI</li>
-        <li>⚙️ Architecting APIs with <strong>Node.js, Express, Supabase &amp; MongoDB</strong></li>
-        <li>🤖 Building LLM workflows &amp; agents with <strong>Python, LangChain &amp; Gemini/OpenAI</strong></li>
-        <li>🧠 Sharpening problem-solving &amp; DSA in <strong>C++</strong> on LeetCode</li>
-        <li>🤝 Open to backend, AI engineering &amp; open-source collaborations</li>
-      </ul>
-    </td>
-    <td width="42%" valign="top" align="center">
-      <h3>🏅 Credentials &amp; Focus</h3>
-      <a href="https://www.credly.com/badges/83ad94c0-61c7-4556-bd89-77b1d47fb4c3/public_url">
-        <img src="./aws-scd-badge.png" width="120" alt="AWS Student Community Day Participant" />
-      </a>
-      <p>
-        <sub><strong>AWS Student Community Day</strong><br/>Currently exploring: Microservices, RAG Pipelines &amp; TypeScript</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+```yaml
+user:       HussainDurrani1
+role:       Backend Engineer & Gen AI Developer
+education:  B.S. Computer Science Student
+languages:  [JavaScript, TypeScript, Python, C++, AssemblyScript]
+backend:    [Node.js, Express 5, Vercel Serverless, Supabase RLS, MongoDB, MySQL]
+ai_stack:   [LangChain, Google Gemini, OpenAI, Pydantic, Prompt Engineering]
+dsa_focus:  C++ Problem Solving (LeetCode & Lab Systems)
+cert:       AWS Student Community Day Participant
+status:     "Open to Backend / Gen AI internships & open-source collaboration"
+```
 
 ---
 
-## 🚀 Featured Projects
+### `$ ls -la ./connect`
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📝 <a href="https://github.com/HussainDurrani1/quiz-platfrom">Quizify — Classroom Assessment Platform</a></h4>
-      <p>Multi-teacher private assessment platform with role-isolated classrooms, batch timers, tab-switch integrity monitoring, and inline grading.</p>
-      <p><code>JavaScript</code> <code>Vercel Functions</code> <code>Supabase RLS</code> <code>Cloudflare R2</code></p>
-      <p>🔗 <a href="https://quiz-platform-zeta-five.vercel.app">Live Demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎬 <a href="https://github.com/HussainDurrani1/yt-clone_backend">YT-Clone Backend API</a></h4>
-      <p>Production-patterned video streaming backend with JWT auth, bcrypt hashing, Cloudinary media uploads, and MongoDB aggregation pipelines.</p>
-      <p><code>Node.js</code> <code>Express 5</code> <code>MongoDB</code> <code>Mongoose</code> <code>JWT</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/HussainDurrani1/personal-linkedin-post-maker">Personal Dev Agent (Gen AI)</a></h4>
-      <p>AI-powered developer content &amp; LinkedIn post generator orchestrated with LangChain multi-provider models and strict Pydantic schemas.</p>
-      <p><code>Python 3.12+</code> <code>LangChain</code> <code>Gemini</code> <code>OpenAI</code> <code>uv</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧶 <a href="https://github.com/HussainDurrani1/hanis_crochet_corner">Hani's Crochet Corner</a></h4>
-      <p>Fast e-commerce showcase with interactive cart state, responsive UI, analytics, and direct WhatsApp order checkout.</p>
-      <p><code>TypeScript</code> <code>Astro</code> <code>Preact</code> <code>Tailwind CSS</code></p>
-    </td>
-  </tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussain-durrani/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Hu55a1nDurran1)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hussaindurrani85@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/hussain__durrani/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100088806792353)
+![Views](https://komarev.com/ghpvc/?username=HussainDurrani1&label=hits&color=22c55e&style=flat-square)
 
 ---
 
-## 🛠️ Tech Stack
+### `$ cat ./tech-stack.md`
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <strong>Backend, Databases &amp; Core</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,py,cpp,mongodb,mysql,supabase" alt="Backend Stack" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Frontend, Cloud &amp; Dev Tools</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=ts,js,astro,tailwind,html,css,vercel,netlify,git,github,figma" alt="Frontend and Tools" />
-    </td>
-  </tr>
-</table>
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p align="center">
-  <sub>Plus: <strong>LangChain</strong> • <strong>Mongoose</strong> • <strong>JWT / Auth</strong> • <strong>REST APIs</strong> • <strong>AssemblyScript</strong> • <strong>Canva</strong></sub>
-</p>
+**Gen AI & Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![AssemblyScript](https://img.shields.io/badge/AssemblyScript-007AAC?style=for-the-badge&logo=assemblyscript&logoColor=white)
+
+**Frontend, Cloud & Tools**  
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
-## 🐍 Contribution Snake
+### `$ systemctl status ./projects`
+
+| Service | Stack | Description | Link |
+| :--- | :--- | :--- | :--- |
+| `quiz-platfrom` | `JS` • `Vercel` • `Supabase` • `R2` | Multi-teacher classroom exam system with anti-cheat & inline grading | [Live](https://quiz-platform-zeta-five.vercel.app) / [Repo](https://github.com/HussainDurrani1/quiz-platfrom) |
+| `yt-clone_backend` | `Node.js` • `Express 5` • `MongoDB` | REST API with JWT auth, Cloudinary media & aggregation pipelines | [Repo](https://github.com/HussainDurrani1/yt-clone_backend) |
+| `personal-dev-agent` | `Python` • `LangChain` • `Pydantic` | Gen AI LinkedIn post maker using Gemini & OpenAI | [Repo](https://github.com/HussainDurrani1/personal-linkedin-post-maker) |
+| `hanis_crochet_corner` | `TypeScript` • `Astro` • `Tailwind` | E-commerce showcase with cart & WhatsApp order flow | [Repo](https://github.com/HussainDurrani1/hanis_crochet_corner) |
+| `GEN_AI_Learnings` | `Python` • `LLMs` • `ChatModels` | Hands-on experiments with LLMs and Gen AI workflows | [Repo](https://github.com/HussainDurrani1/GEN_AI_Learnings) |
+| `DSA_LeetCode` | `C++` | Curated LeetCode algorithmic problem solutions | [Repo](https://github.com/HussainDurrani1/DSA_LeetCode) |
+
+---
+
+### `$ ./run-snake.sh`
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HussainDurrani1/HussainDurrani1/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HussainDurrani1/HussainDurrani1/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/HussainDurrani1/HussainDurrani1/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Snake eating commits" src="https://raw.githubusercontent.com/HussainDurrani1/HussainDurrani1/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
 ---
 
-## 📊 GitHub &amp; Coding Telemetry
+### `$ top --metrics`
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=HussainDurrani1&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0D1117" height="175" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=HussainDurrani1&theme=tokyo-night&hide_border=true&background=0D1117" height="175" alt="GitHub Streak" />
+  <img src="https://github-stats-extended.vercel.app/api?username=HussainDurrani1&show_icons=true&theme=matrix&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HussainDurrani1&layout=compact&theme=matrix&hide_border=true" height="170" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HussainDurrani1&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
-  <!-- Replace HussainDurrani1 below if your LeetCode handle differs -->
-  <img src="https://leetcard.jacoblin.cool/HussainDurrani1?theme=dark&font=Fira_Code&ext=heatmap" height="165" alt="LeetCode Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HussainDurrani1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HussainDurrani1&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </p>
 
 ---
 
+### `$ ls ./badges && fortune`
+
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <a href="https://www.credly.com/badges/83ad94c0-61c7-4556-bd89-77b1d47fb4c3/public_url">
+    <img src="./aws-scd-badge.png" width="120" alt="AWS Student Community Day Participant" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Dev Quote" />
 </p>

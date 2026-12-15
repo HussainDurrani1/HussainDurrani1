@@ -152,10 +152,6 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HussainDurrani1&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HussainDurrani1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-</p>
-
 ---
 
 <p align="center">
